@@ -1,0 +1,20 @@
+{
+  "name": "boardgame-netlify-identity",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "dev": "netlify dev",
+    "dev:vite": "vite --host 0.0.0.0",
+    "build": "vite build",
+    "preview": "vite preview"
+  },
+  "dependencies": {
+    "@netlify/blobs": "latest",
+    "@netlify/identity": "latest",
+    "vite": "latest"
+  },
+  "devDependencies": {
+    "netlify-cli": "latest"
+  }
+}
